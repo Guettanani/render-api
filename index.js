@@ -6,4 +6,6 @@ app.get('/', (req, res) => {
   res.send('Hello from Render Auto Deploy');
 });
 
-app.listen(PORT, () => console.log('Server running on ' + PORT));
+app.listen(PORT, () => {
+  console.log('Server running on port ' + PORT);
+});
